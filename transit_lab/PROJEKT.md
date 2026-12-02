@@ -12,6 +12,12 @@ Then you do what a real observation does: add noise, and check that the signal s
 
 This is a simulation, and it is also a measurement. The program does not know the answer in advance; it finds the dip by counting pixels and comparing numbers.
 
+## What It Will Look Like
+
+![Light curve of a transit](example.png)
+
+*The picture below is one possible result: the light curve of one transit, with the dip in the middle and noise visible along the flat parts. Your own curve will have a different depth, a different duration and a different noise.*
+
 ## Why This Project Is Yours
 
 You wrote that you are interested in exoplanets, stellar evolution and star classification, that you photograph the sky, and that you play games. A transit is the place where all four meet: it is how exoplanets are found, it is a picture turned into a measurement, and it is a small simulation you can control. The noise part is not decoration — it is the difference between a plot that looks nice and a signal you could defend.
